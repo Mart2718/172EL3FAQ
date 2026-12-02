@@ -148,6 +148,35 @@
         "faq-4",
         "faq-10"
       ]
+    },
+    {
+      "id": "vid-7",
+      "title": "Introduction to Logarithms",
+      "url": "https://youtu.be/z296tOPj0HA",
+      "description": "Introduces logarithms: log_b(a) is the exponent you put on b to get a, and how this undoes exponential functions.",
+      "category": "converting-forms",
+      "relatedFaqs": [
+        "faq-5"
+      ]
+    },
+    {
+      "id": "vid-8",
+      "title": "Ex 2: Evaluate Logarithms Without a Calculator - Fractions",
+      "url": "https://youtu.be/86lnUBE-uko",
+      "description": "Evaluates logarithms without a calculator when the answer is a fraction or negative, by writing the argument as a power of the base.",
+      "category": "evaluating",
+      "relatedFaqs": []
+    },
+    {
+      "id": "vid-9",
+      "title": "Ex: Find the Domain of Logarithmic Functions",
+      "url": "https://youtu.be/_Om0ZMzIgUk",
+      "description": "Finds the domain of logarithmic functions by setting the argument greater than 0, since a log's argument must be positive.",
+      "category": "evaluating",
+      "relatedFaqs": [
+        "faq-11",
+        "faq-12"
+      ]
     }
   ],
   "apps": [
